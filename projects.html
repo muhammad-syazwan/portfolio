@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Projects | Muhammad Syazwan | Geospatial Analyst</title>
+  <meta name="color-scheme" content="light dark">
+
+  <!-- Tab icon -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Styles (fonts are loaded at the top of style.css) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  HOW TO EDIT THIS PAGE
+  - Pictures:  change the src="assets/..." link of each <img>. A missing file shows the "MS" box.
+  - Email / LinkedIn: search for "your.email@example.com" and "your-profile" and replace them.
+  - Every section starts with a big comment banner like the ones below.
+-->
+
+<!-- ============================================================
+     BACKGROUND (animated contour lines, drawn by script.js)
+     ============================================================ -->
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<!-- ============================================================
+     NAVIGATION BAR
+     ============================================================ -->
+<nav class="nav glass" id="nav">
+  <a class="brand" href="index.html">Muhammad <em>Syazwan</em></a>
+  <button class="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <ul>
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#experiences">Experiences</a></li>
+    <li><a href="index.html#projects">Projects</a></li>
+    <li><a href="index.html#skills">Skills</a></li>
+  </ul>
+  <a class="nav-cta" href="index.html#contact">Contact Me</a>
+</nav>
+
+<main>
+
+<!-- ============================================================
+     BACK BUTTON
+     ============================================================ -->
+<div class="wrap">
+  <a class="back" href="index.html#projects">&larr; Back to portfolio</a>
+</div>
+
+<div class="wrap">
+
+    <!-- ============================================================
+     PROJECT: STATE ROAD DATA COLLECTION
+     ============================================================ -->
+    <article class="entry glass" id="a" data-name="State Road Data Collection">
+
+      <!-- Project logo and name -->
+      <header class="entry-head">
+        <div class="ph circle sm"><span>MS</span><img src="assets/projects/JKR Malaysia.png" alt="State Road Data Collection logo" loading="lazy" onerror="this.remove()"></div>
+        <div>
+          <h2>Data Collection for State Road in Peninsular Malaysia (LiDAR and Field Data Collection)</h2>
+          <p class="period"><b>2024 – 2026</b></p>
+        </div>
+      </header>
+
+      <!-- Project details -->
+      <div class="sep">
+        <h4>Project Overview</h4>
+        <p>A geospatial data collection project covering state roads across Peninsular Malaysia, focused on slope inventory mapping and engineering-related slope information. It combines LiDAR-derived terrain data with field survey observations to produce accurate geospatial datasets for the Public Works Department Headquarters (JKR HQ). My main role was independent data checker: reviewing contractor deliverables against the client's specifications before transferring the verified datasets to the JKR HQ server.</p>
+
+        <h4>Problem Statement</h4>
+        <p>Managing large volumes of LiDAR-derived and field-collected data across multiple state road networks makes it hard to keep data accurate, consistent and compliant. Discrepancies between LiDAR outputs, GIS datasets and field records could weaken slope inventory reliability and later engineering use. A dedicated verification process was needed to find inconsistencies and validate deliverables before final submission to JKR HQ.</p>
+
+        <h4>My Responsibilities</h4>
+        <ul>
+          <li><b>Independent Data Verification:</b> Reviewed contractor-submitted LiDAR, GIS and field survey deliverables against project specifications and client requirements.</li>
+          <li><b>Spatial Data Quality Control:</b> Verified slope locations, polygon boundaries, spatial attributes and supporting information for consistency and completeness.</li>
+          <li><b>LiDAR and GIS Assessment:</b> Examined terrain-derived products and GIS datasets for discrepancies against field observations.</li>
+          <li><b>Field Data Verification:</b> Reviewed slope characteristics, structural features, utilities and slope failure conditions.</li>
+          <li><b>Issue Identification and Correction Monitoring:</b> Documented discrepancies, communicated issues for correction and re-checked revised submissions.</li>
+          <li><b>Client Data Coordination:</b> Coordinated verification and submission between the contractor and JKR HQ.</li>
+          <li><b>Final Data Submission:</b> Transferred verified datasets to the JKR HQ server.</li>
+        </ul>
+
+        <!-- Pictures: replace each src link and caption -->
+        <div class="shots">
+          <figure>
+            <div class="ph shot"><span>MS</span><img src="assets/projects/state road/State Road 1.jpg" alt="LiDAR data review" loading="lazy" onerror="this.remove()"></div>
+            <figcaption>LiDAR data review</figcaption>
+          </figure>
+          <figure>
+            <div class="ph shot"><span>MS</span><img src="assets/projects/state road/State Road 2.jpg" alt="Field data verification" loading="lazy" onerror="this.remove()"></div>
+            <figcaption>Field data verification</figcaption>
+          </figure>
+          <figure>
+            <div class="ph shot"><span>MS</span><img src="assets/projects/state road/State Road 3.jpg" alt="Verified data submission to JKR HQ" loading="lazy" onerror="this.remove()"></div>
+            <figcaption>Verified data submission to JKR HQ</figcaption>
+          </figure>
+        </div>
+
+        <!-- Project workflow: one list item per step -->
+        <h4>Project Workflow</h4>
+        <ol class="flow">
+          <li><strong>Data Acquisition</strong><span>LiDAR and field slope data are collected.</span></li>
+          <li><strong>Data Processing</strong><span>LiDAR products and GIS datasets are produced.</span></li>
+          <li><strong>Data Conversion</strong><span>Outputs are converted to the client's required formats.</span></li>
+          <li><strong>Data Submission</strong><span>The contractor submits deliverables for checking.</span></li>
+          <li><strong>Quality Check</strong><span>Data is reviewed against the client's specifications.</span></li>
+          <li><strong>Discrepancy Identification &amp; Correction</strong><span>Issues are documented, returned and re-checked.</span></li>
+          <li><strong>Verified Data Submission</strong><span>Approved datasets go to the JKR HQ server.</span></li>
+        </ol>
+      </div>
+
+    </article>
+
+    <!-- ============================================================
+     PROJECT: DATA COLLECTION PULAU PANGKOR
+     ============================================================ -->
+    <article class="entry glass" id="b" data-name="Pulau Pangkor Data Collection ">
+
+      <!-- Project logo and name -->
+      <header class="entry-head">
+        <div class="ph circle sm"><span>MS</span><img src="assets/projects/JKR Malaysia.png" alt="Pulau Pangkor Data Collection logo" loading="lazy" onerror="this.remove()"></div>
+        <div>
+          <h2>Pulau Pangkor Data Collection</h2>
+          <p class="period"><b>January 2026 – December 2026</b></p>
+        </div>
+      </header>
+
+      <!-- Project details -->
+      <div class="sep">
+        <h4>Project Overview</h4>
+        <p>A rapid geospatial data collection project on Pulau Pangkor, focused on slope inventory mapping and field data acquisition using UAVs. Unlike conventional LiDAR-based collection, it used DJI Mavic 3E and DJI Matrice 4T drones for aerial acquisition and field documentation. The work ran within a strict four-day window, requiring careful flight planning, efficient field coordination and systematic data collection.</p>
+
+        <h4>Problem Statement</h4>
+        <p>Comprehensive slope data collection in four days brought logistical and technical challenges. With a one-time field opportunity, there was little to no room to re-survey missing, incomplete or problematic data. Image quality, coverage gaps, flight execution or field observations could all compromise the final datasets, so drone mission planning, careful monitoring and immediate verification were essential.</p>
+
+        <h4>My Responsibilities</h4>
+        <ul>
+          <li><b>Survey Preparation:</b> Planned drone missions, flight routes and field logistics for the four-day window.</li>
+          <li><b>Drone Operation:</b> Flew the DJI Mavic 3E and DJI Matrice 4T for aerial data acquisition and documentation.</li>
+          <li><b>Field Data Collection:</b> Captured imagery and slope observations systematically across the island.</li>
+          <li><b>On-Site Verification:</b> Checked coverage and data quality immediately to avoid gaps.</li>
+          <li><b>Data Organisation:</b> Organised and prepared collected data for processing and delivery.</li>
+        </ul>
+
+        <!-- Pictures: replace each src link and caption -->
+        <div class="shots">
+          <figure>
+            <div class="ph shot"><span>MS</span><img src="assets/projects/pulau pangkor/Pulau Pangkor 1.jpg" alt="Drone flight on Pulau Pangkor" loading="lazy" onerror="this.remove()"></div>
+            <figcaption>Drone flight on Pulau Pangkor</figcaption>
+          </figure>
+          <figure>
+            <div class="ph shot"><span>MS</span><img src="assets/projects/pulau pangkor/Pulau Pangkor 2.jpg" alt="Drone images processing using Agisoft Metashape" loading="lazy" onerror="this.remove()"></div>
+            <figcaption>Drone images processing using Agisoft Metashape</figcaption>
+          </figure>
+          <figure>
+            <div class="ph shot"><span>MS</span><img src="assets/projects/pulau pangkor/Pulau Pangkor 3.jpeg" alt="Pulau Pangkor mapping results presentation at JKR Manjung" loading="lazy" onerror="this.remove()"></div>
+            <figcaption>Pulau Pangkor mapping results presentation at JKR Manjung</figcaption>
+          </figure>
+        </div>
+
+        <!-- Project workflow: one list item per step -->
+        <h4>Project Workflow</h4>
+        <ol class="flow">
+          <li><strong>Survey Preparation</strong><span>Plan missions, routes and field logistics.</span></li>
+          <li><strong>Drone Deployment</strong><span>Fly the DJI Mavic 3E and Matrice 4T on site.</span></li>
+          <li><strong>Aerial &amp; Field Data Collection</strong><span>Capture imagery and slope observations.</span></li>
+          <li><strong>On-Site Data Verification</strong><span>Check coverage and quality before leaving each area.</span></li>
+          <li><strong>Data Organisation &amp; Preparation</strong><span>Sort and structure the collected data.</span></li>
+          <li><strong>Geospatial Data Deliverables</strong><span>Hand over the finished datasets.</span></li>
+        </ol>
+      </div>
+
+    </article>
+
+    <!-- ============================================================
+     PROJECT: GIS TOOLBOX DEVELOPMENT &AMP; AUTOMATION
+     ============================================================ -->
+    <article class="entry glass" id="c" data-name="GIS Toolbox Development &amp; Automation">
+
+      <!-- Project logo and name -->
+      <header class="entry-head">
+        <div class="ph circle sm"><span>MS</span><img src="assets/projects/Toolbox.png" alt="GIS Toolbox Development &amp; Automation logo" loading="lazy" onerror="this.remove()"></div>
+        <div>
+          <h2>GIS Toolbox Development &amp; Automation</h2>
+          <p class="period"><b>August 2026</b></p>
+        </div>
+      </header>
+
+      <!-- Project details -->
+      <div class="sep">
+        <h4>Project Overview</h4>
+        <p>Developed and enhanced custom GIS geoprocessing toolboxes to automate slope hazard and risk assessments, distance calculations and other spatial parameters needed for slope inventory mapping. The tools streamline repetitive GIS operations, standardise calculations and improve processing efficiency across projects, including the State Road and Pulau Pangkor projects.</p>
+
+        <h4>Problem Statement</h4>
+        <p>Processing slope inventory datasets involves many calculations and spatial analysis steps to derive hazard, risk and other engineering parameters. Doing this manually or through lengthy workflows is slow, repetitive and inconsistent, especially across large multi-location datasets, and existing workflows hit software performance limits. Customised GIS tools were needed to simplify complex operations and give consistent outputs.</p>
+
+        <h4>My Responsibilities</h4>
+        <ul>
+          <li><b>GIS Toolbox Development:</b> Developed custom geoprocessing tools for slope hazard, risk assessment and other spatial parameter calculations.</li>
+          <li><b>Workflow Automation:</b> Converted repetitive, complex procedures into structured, reusable geoprocessing workflows.</li>
+          <li><b>Spatial Analysis Development:</b> Implemented methods such as building-to-slope-crest distance and other slope-related measurements.</li>
+          <li><b>Processing Optimisation:</b> Improved existing workflows to overcome performance limits on large datasets.</li>
+          <li><b>Toolbox Testing and Validation:</b> Tested outputs to verify calculation accuracy and suitability for project requirements.</li>
+          <li><b>Cross-Project Implementation:</b> Applied the tools across multiple similar projects.</li>
+        </ul>
+
+        <!-- Pictures: replace each src link and caption -->
+        <div class="shots">
+          <figure>
+            <div class="ph shot"><span>MS</span><img src="assets/projects/arcgis toolbox/Toolbox 1.jpg" alt="Hazard Toolbox in ArcGIS Pro ModelBuilder" loading="lazy" onerror="this.remove()"></div>
+            <figcaption>Hazard Toolbox in ArcGIS Pro ModelBuilder</figcaption>
+          </figure>
+          <figure>
+            <div class="ph shot"><span>MS</span><img src="assets/projects/arcgis toolbox/Toolbox 2.jpg" alt="Risk Toolbox in ArcGIS Pro ArcPy Script" loading="lazy" onerror="this.remove()"></div>
+            <figcaption>Risk Toolbox in ArcGIS Pro ArcPy Script</figcaption>
+          </figure>
+          <figure>
+            <div class="ph shot"><span>MS</span><img src="assets/projects/arcgis toolbox/Toolbox 3.jpg" alt="Tool testing and validation" loading="lazy" onerror="this.remove()"></div>
+            <figcaption>Tool testing and validation</figcaption>
+          </figure>
+        </div>
+      </div>
+
+    </article>
+
+    <!-- ============================================================
+     PROJECT: PDF PROFORMA &AMP; DATA EXTRACTION
+     ============================================================ -->
+    <article class="entry glass" id="d" data-name="PDF Proforma &amp; Data Extraction">
+
+      <!-- Project logo and name -->
+      <header class="entry-head">
+        <div class="ph circle sm"><span>MS</span><img src="assets/projects/PDF.png" alt="PDF Proforma &amp; Data Extraction Automation logo" loading="lazy" onerror="this.remove()"></div>
+        <div>
+          <h2>PDF Proforma &amp; Data Extraction Automation</h2>
+          <p class="period"><b>September 2026</b></p>
+        </div>
+      </header>
+
+      <!-- Project details -->
+      <div class="sep">
+        <h4>Project Overview</h4>
+        <p>Developed and used digital fillable PDF proforma to streamline slope inventory recording and documentation. The forms support structured data entry and consistent information. PDF data extraction workflows then pull information from completed forms into structured datasets for processing, verification and GIS database integration.</p>
+
+        <h4>Problem Statement</h4>
+        <p>Paper-based recording and manual transfer from completed proforma is slow and prone to entry errors, and large volumes of slope records are hard to keep consistent. Digital fillable forms and automated extraction improve entry efficiency, standardise collection and simplify conversion into structured digital datasets.</p>
+
+        <h4>My Responsibilities</h4>
+        <ul>
+          <li><b>Digital Form Development:</b> Created fillable PDF proforma with structured input fields for slope inventory collection.</li>
+          <li><b>Form Standardisation:</b> Organised layouts and fields to support consistent recording and documentation.</li>
+          <li><b>PDF Data Extraction:</b> Extracted information from completed forms into structured digital datasets.</li>
+          <li><b>Workflow Improvement:</b> Streamlined the move from field information to digital records, reducing repetitive manual entry.</li>
+        </ul>
+
+        <!-- Pictures: replace each src link and caption -->
+        <div class="shots">
+          <figure>
+            <div class="ph shot"><span>MS</span><img src="assets/projects/proforma/Proforma 1.jpg" alt="Fillable PDF proforma" loading="lazy" onerror="this.remove()"></div>
+            <figcaption>Fillable PDF proforma</figcaption>
+          </figure>
+          <figure>
+            <div class="ph shot"><span>MS</span><img src="assets/projects/proforma/Proforma 2.jpg" alt="Embeded custom calculation script" loading="lazy" onerror="this.remove()"></div>
+            <figcaption>Embeded custom calculation script</figcaption>
+          </figure>
+          <figure>
+            <div class="ph shot"><span>MS</span><img src="assets/projects/proforma/Proforma 3.jpg" alt="CSV extracted for the geodatabase" loading="lazy" onerror="this.remove()"></div>
+            <figcaption>CSV extracted for the geodatabase</figcaption>
+          </figure>
+        </div>
+      </div>
+
+    </article>
+
+</div>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <!-- Column 1: name and job title -->
+      <div>
+        <a class="f-name" href="index.html">Muhammad Syazwan</a>
+        <p class="f-title">Geospatial Analyst</p>
+      </div>
+      <!-- Column 2: quick links -->
+      <div>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#experiences">Experiences</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          <li><a href="index.html#skills">Skills</a></li>
+        </ul>
+      </div>
+      <!-- Column 3: contact -->
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:muhammadsyazwan71099@gmail.com">Email</a></li>
+          <li><a href="https://www.linkedin.com/in/muhammad-syazwan-bin-omar-12345mso" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <!-- Copyright -->
+    <p class="copy">Copyright © 2026. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

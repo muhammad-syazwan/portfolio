@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Muhammad Syazwan | Geospatial Analyst</title>
+  <meta name="color-scheme" content="light dark">
+
+  <!-- Tab icon -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Styles (fonts are loaded at the top of style.css) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     BACKGROUND (animated contour lines, drawn by script.js)
+     ============================================================ -->
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<!-- ============================================================
+     NAVIGATION BAR
+     ============================================================ -->
+<nav class="nav glass" id="nav">
+  <a class="brand" href="index.html">Muhammad <em>Syazwan</em></a>
+  <button class="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <ul>
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#experiences">Experiences</a></li>
+    <li><a href="index.html#projects">Projects</a></li>
+    <li><a href="index.html#skills">Skills</a></li>
+  </ul>
+  <a class="nav-cta" href="index.html#contact">Contact Me</a>
+</nav>
+
+<main>
+
+<!-- ============================================================
+     01 - HERO SECTION
+     ============================================================ -->
+<section class="hero" id="hero" data-name="Hero">
+  <div class="wrap">
+
+    <!-- Left: name, job title, description and buttons -->
+    <div class="txt">
+      <h1>Muhammad Syazwan</h1>
+      <p class="role">Geospatial Analyst</p>
+      <p>I am a geospatial analyst with experience turning LiDAR, drone and field survey data into reliable GIS datasets for slope and infrastructure projects across Peninsular Malaysia. I verify data quality, build ArcGIS Pro automation tools and keep slope inventory workflows consistent from the field to the geodatabase.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="mailto:muhammadsyazwan71099@gmail.com">Write me an email</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/muhammad-syazwan-bin-omar-12345mso" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+
+    <!-- Right: profile picture and cursor coordinates -->
+    <div class="pcol">
+      <!-- Profile picture: replace the src link -->
+      <div class="ph portrait"><span>MS</span><img src="assets/Profile.jpg" alt="Portrait of Muhammad Syazwan" loading="lazy" onerror="this.remove()"></div>
+      <!-- Coordinates follow the cursor (updated by script.js) -->
+      <div class="coords glass" aria-hidden="true"><span>Cursor:</span> <span id="ll" style="color:inherit">3.13900° N, 101.68690° E</span></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     02 - ABOUT ME (bento grid)
+     ============================================================ -->
+<section id="about" data-name="About me">
+  <div class="wrap">
+    <h2>About Me</h2>
+    <div class="bento">
+
+      <!-- Years of experience -->
+      <div class="box glass b-years">
+        <div class="big">3+</div>
+        <p>years of experience as a Geospatial Analyst</p>
+      </div>
+
+      <!-- Education -->
+      <div class="box glass b-edu">
+        <h3>Education</h3>
+        <p>Bachelor of Social Sciences with Honours (Geography)</p>
+      </div>
+
+      <!-- Current job -->
+      <div class="box glass b-job">
+        <h3>Current job</h3>
+        <p>I validate LiDAR, GIS and field survey data on the State Road Slope Mapping Project across Peninsular Malaysia, checking that every deliverable is accurate, complete and meets the client's specifications.</p>
+      </div>
+
+      <!-- Technical interests -->
+      <div class="box glass b-int">
+        <h3>Technical interests</h3>
+        <p>I am passionate about modernizing geospatial workflows—from automating routine data processing and building web-based GIS tools to exploring AI-driven spatial analysis.</p>
+      </div>
+
+      <!-- Picture slideshow (changes every 5 seconds) - replace the 3 src links -->
+      <div class="box glass b-slide">
+        <div class="frame">
+          <div class="ph slide on"><span>MS</span><img src="assets/About1.jpg" alt="About photo 1" loading="lazy" onerror="this.remove()"></div>
+          <div class="ph slide"><span>MS</span><img src="assets/About2.jpg" alt="About photo 2" loading="lazy" onerror="this.remove()"></div>
+          <div class="ph slide"><span>MS</span><img src="assets/About3.jpg" alt="About photo 3" loading="lazy" onerror="this.remove()"></div>
+        </div>
+        <div class="dots">
+          <button aria-label="Photo 1"></button>
+          <button aria-label="Photo 2"></button>
+          <button aria-label="Photo 3"></button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     03 - EXPERIENCES (cards link to experiences.html)
+     ============================================================ -->
+<section id="experiences" data-name="Experiences">
+  <div class="wrap">
+    <h2>Experiences</h2>
+    <div class="cards">
+
+        <!-- Company card: TAC Mapping Sdn. Bhd. -->
+        <article class="card glass">
+          <div class="ph circle"><span>MS</span><img src="assets/works/TAC Mapping Sdn Bhd.png" alt="TAC Mapping Sdn. Bhd. logo" loading="lazy" onerror="this.remove()"></div>
+          <h3>TAC Mapping Sdn. Bhd.</h3>
+          <ul class="roles">
+          <li>Geospatial Analyst</li>
+          <li>GIS Officer</li>
+          <li>Liaison Officer</li>
+          </ul>
+          <p class="period"><b>2024 – 2026</b></p>
+          <a class="btn ghost" href="experiences.html#tac">Learn More</a>
+        </article>
+
+        <!-- Company card: Meraque Services Sdn. Bhd. -->
+        <article class="card glass">
+          <div class="ph circle"><span>MS</span><img src="assets/works/Meraque Services Sdn Bhd.png" alt="Meraque Services Sdn. Bhd. logo" loading="lazy" onerror="this.remove()"></div>
+          <h3>Meraque Services Sdn. Bhd.</h3>
+          <ul class="roles">
+          <li>GIS Surveyor<small>(On-the-Job-Training)</small></li>
+          </ul>
+          <p class="period"><b>November – December 2023</b></p>
+          <a class="btn ghost" href="experiences.html#meraque">Learn More</a>
+        </article>
+
+        <!-- Company card: Pejabat Daerah Kecil dan Tanah Gemas -->
+        <article class="card glass">
+          <div class="ph circle"><span>MS</span><img src="assets/works/Negeri Sembilan.jpg" alt="Pejabat Daerah Kecil dan Tanah Gemas logo" loading="lazy" onerror="this.remove()"></div>
+          <h3>Pejabat Daerah Kecil dan Tanah Gemas</h3>
+          <ul class="roles">
+          <li>Land &amp; Technical Officer</li>
+          </ul>
+          <p class="period"><b>August – September 2022</b></p>
+          <a class="btn ghost" href="experiences.html#gemas">Learn More</a>
+        </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     04 - PROJECTS (cards link to projects.html)
+     ============================================================ -->
+<section id="projects" data-name="Projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="cards two">
+
+        <!-- Project card: State Road Data Collection -->
+        <article class="card glass">
+          <div class="ph circle"><span>MS</span><img src="assets/projects/JKR Malaysia.png" alt="State Road Data Collection logo" loading="lazy" onerror="this.remove()"></div>
+          <h3>State Road Data Collection</h3>
+          <p class="period"><b>2024 – 2026</b></p>
+          <a class="btn ghost" href="projects.html#a">Learn More</a>
+        </article>
+
+        <!-- Project card: Pulau Pangkor Data Collection -->
+        <article class="card glass">
+          <div class="ph circle"><span>MS</span><img src="assets/projects/JKR Malaysia.png" alt="Pulau Pangkor Data Collection logo" loading="lazy" onerror="this.remove()"></div>
+          <h3>Pulau Pangkor Data Collection</h3>
+          <p class="period"><b>January 2026 – December 2026</b></p>
+          <a class="btn ghost" href="projects.html#b">Learn More</a>
+        </article>
+
+        <!-- Project card: GIS Toolbox Development &amp; Automation -->
+        <article class="card glass">
+          <div class="ph circle"><span>MS</span><img src="assets/projects/Toolbox.png" alt="GIS Toolbox Development &amp; Automation logo" loading="lazy" onerror="this.remove()"></div>
+          <h3>GIS Toolbox Development &amp; Automation</h3>
+          <p class="period"><b>August 2026</b></p>
+          <a class="btn ghost" href="projects.html#c">Learn More</a>
+        </article>
+
+        <!-- Project card: PDF Proforma &amp; Data Extraction -->
+        <article class="card glass">
+          <div class="ph circle"><span>MS</span><img src="assets/projects/PDF.png" alt="PDF Proforma &amp; Data Extraction logo" loading="lazy" onerror="this.remove()"></div>
+          <h3>PDF Proforma &amp; Data Extraction</h3>
+          <p class="period"><b>September 2026</b></p>
+          <a class="btn ghost" href="projects.html#d">Learn More</a>
+        </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     05 - SKILLS
+     ============================================================ -->
+<section id="skills" data-name="Skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+
+      <!-- Skill: GIS Software -->
+      <div class="skill glass">
+        <h3>GIS Software</h3>
+        <p>Proficient in ArcGIS Pro, QGIS, Global Mapper and Agisoft Metashape for data analysis, mapping, visualisation and geospatial processing.</p>
+        <div class="chips">
+          <div class="chip"><div class="ph "><span>MS</span><img src="assets/skills/ArcGIS Pro.png" alt="ArcGIS Pro" loading="lazy" onerror="this.remove()"></div><span>ArcGIS Pro</span></div>
+          <div class="chip"><div class="ph "><span>MS</span><img src="assets/skills/QGIS.png" alt="QGIS" loading="lazy" onerror="this.remove()"></div><span>QGIS</span></div>
+          <div class="chip"><div class="ph "><span>MS</span><img src="assets/skills/Global Mapper.png" alt="Global Mapper" loading="lazy" onerror="this.remove()"></div><span>Global Mapper</span></div>
+          <div class="chip"><div class="ph "><span>MS</span><img src="assets/skills/Agisoft Metashape.jpg" alt="Agisoft Metashape" loading="lazy" onerror="this.remove()"></div><span>Agisoft Metashape</span></div>
+        </div>
+      </div>
+
+      <!-- Skill: Drone Piloting -->
+      <div class="skill glass">
+        <h3>Drone Piloting</h3>
+        <p>Experienced in operating the DJI Mavic 3E and DJI Matrice 4T for aerial mapping and inspection, automated flight planning, high-quality photo and video capture, processing drone data into GIS datasets and maintaining equipment for safe, compliant operations.</p>
+        <div class="chips">
+          <div class="chip"><div class="ph "><span>MS</span><img src="assets/skills/DJI Mavic 3E.png" alt="DJI Mavic 3E" loading="lazy" onerror="this.remove()"></div><span>DJI Mavic 3E</span></div>
+          <div class="chip"><div class="ph "><span>MS</span><img src="assets/skills/DJI Matrice 4T.png" alt="DJI Matrice 4T" loading="lazy" onerror="this.remove()"></div><span>DJI Matrice 4T</span></div>
+        </div>
+      </div>
+
+      <!-- Skill: Slope Inventory &amp; Assessment -->
+      <div class="skill glass">
+        <h3>Slope Inventory &amp; Assessment</h3>
+        <p>Skilled in assessing roadside slopes by measuring slope geometry, identifying slope characteristics and documenting conditions for infrastructure management and maintenance.</p>
+      </div>
+
+      <!-- Skill: GIS Tools Development &amp; Automation -->
+      <div class="skill glass">
+        <h3>GIS Tools Development &amp; Automation</h3>
+        <p>Enhance and develop GIS tools using ArcGIS Pro ModelBuilder, Python and ArcPy to automate geoprocessing workflows, slope hazard and risk assessments and spatial data management.</p>
+        <div class="chips">
+          <div class="chip"><div class="ph "><span>MS</span><img src="assets/skills/ArcGIS Pro.png" alt="ArcGIS Pro" loading="lazy" onerror="this.remove()"></div><span>ArcGIS Pro</span></div>
+          <div class="chip"><div class="ph "><span>MS</span><img src="assets/skills/Python.png" alt="Python" loading="lazy" onerror="this.remove()"></div><span>Python</span></div>
+        </div>
+      </div>
+
+      <!-- Skill: Geospatial Data Quality Control -->
+      <div class="skill glass">
+        <h3>Geospatial Data Quality Control</h3>
+        <p>Experienced in verifying and validating geospatial datasets for accuracy, completeness and compliance with project specifications before delivery to clients.</p>
+      </div>
+
+      <!-- Skill: Digital Forms &amp; Data Automation -->
+      <div class="skill glass">
+        <h3>Digital Forms &amp; Data Automation</h3>
+        <p>Developed interactive PDF forms with automated calculations and CSV data extraction to simplify field data transfer, streamline processing, and improve GIS integration.</p>
+      </div>
+
+      <!-- Skill: Web Development -->
+      <div class="skill glass">
+        <h3>Web Development</h3>
+        <p>Designing and building clean, responsive web pages with HTML and CSS, with a growing interest in web-based GIS for sharing maps online.</p>
+        <div class="chips">
+          <div class="chip"><div class="ph "><span>MS</span><img src="assets/skills/HTML.jpg" alt="HTML" loading="lazy" onerror="this.remove()"></div><span>HTML</span></div>
+          <div class="chip"><div class="ph "><span>MS</span><img src="assets/skills/CSS.jpg" alt="CSS" loading="lazy" onerror="this.remove()"></div><span>CSS</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     06 - CONTACT
+     ============================================================ -->
+<section id="contact" data-name="Contact">
+  <div class="wrap">
+    <div class="contact-card glass">
+      <h2>Let’s talk about your <em>spatial data</em></h2>
+      <p>Reach me by email or LinkedIn. I am happy to discuss about your project.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="mailto:muhammadsyazwan71099@gmail.com">Email</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/muhammad-syazwan-bin-omar-12345mso" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <!-- Column 1: name and job title -->
+      <div>
+        <a class="f-name" href="index.html">Muhammad Syazwan</a>
+        <p class="f-title">Geospatial Analyst</p>
+      </div>
+      <!-- Column 2: quick links -->
+      <div>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#experiences">Experiences</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          <li><a href="index.html#skills">Skills</a></li>
+        </ul>
+      </div>
+      <!-- Column 3: contact -->
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:muhammadsyazwan71099@gmail.com">Email</a></li>
+          <li><a href="https://www.linkedin.com/in/muhammad-syazwan-bin-omar-12345mso" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <!-- Copyright -->
+    <p class="copy">Copyright © 2026. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
